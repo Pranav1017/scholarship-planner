@@ -1,0 +1,2921 @@
+[
+  {
+    "title": "Federal Pell Grant",
+    "provider": "U.S. Department of Education",
+    "description": "Need-based federal grant for undergraduate students with exceptional financial need.",
+    "amount": 7395,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://studentaid.gov/h/apply-for-aid/fafsa",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "Complete the Free Application for Federal Student Aid"
+      }
+    ]
+  },
+  {
+    "title": "Federal Supplemental Educational Opportunity Grant (FSEOG)",
+    "provider": "U.S. Department of Education",
+    "description": "Campus-based grant for undergraduates with exceptional financial need. Funds are limited and awarded by participating schools.",
+    "amount": 4000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://studentaid.gov/understand-aid/types/grants/fseog",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "Must file FAFSA early due to limited funding"
+      }
+    ]
+  },
+  {
+    "title": "TEACH Grant",
+    "provider": "U.S. Department of Education",
+    "description": "Grant for students who plan to teach in a high-need field at a low-income school. Requires a service commitment.",
+    "amount": 4000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Education", "Teaching"],
+    "incomeBand": "any",
+    "applicationUrl": "https://studentaid.gov/understand-aid/types/grants/teach",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "Required to establish eligibility"
+      },
+      {
+        "code": "service_agreement",
+        "label": "Service Agreement",
+        "description": "Agreement to teach in a high-need field for at least four years"
+      }
+    ]
+  },
+  {
+    "title": "Federal Supplemental Educational Opportunity Grant (FSEOG)",
+    "provider": "U.S. Department of Education",
+    "description": "Campus-based grant for undergraduates with exceptional financial need. Funds are limited and awarded by participating schools.",
+    "amount": 4000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://studentaid.gov/understand-aid/types/grants/fseog",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "Must file FAFSA early due to limited funding"
+      }
+    ]
+  },
+  {
+    "title": "Pell Grant",
+    "provider": "U.S. Department of Education",
+    "description": "Federal grant for undergraduate students with financial need.",
+    "amount": 7395,
+    "currency": "USD",
+    "deadline": "June 30",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://studentaid.gov/understand-aid/types/grants/pell",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "Completion of FAFSA required"
+      }
+    ]
+  },
+  {
+    "title": "TEACH Grant",
+    "provider": "U.S. Department of Education",
+    "description": "Grant for students who plan to teach in high-need fields in low-income schools.",
+    "amount": 4000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US or Eligible Non-Citizen",
+    "regions": ["All States"],
+    "majors": ["Education"],
+    "incomeBand": "any",
+    "applicationUrl": "https://studentaid.gov/understand-aid/types/grants/teach",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "Teaching Commitment",
+        "description": "Must commit to teaching in a high-need field"
+      }
+    ]
+  },
+  {
+    "title": "Coca-Cola Scholars Program",
+    "provider": "The Coca-Cola Scholars Foundation",
+    "description": "Merit-based scholarship for high-achieving high school seniors.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": 19,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.coca-colascholarsfoundation.org",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Academic Excellence",
+        "description": "Strong academic and leadership record required"
+      }
+    ]
+  },
+  {
+    "title": "Gates Millennium Scholars Program",
+    "provider": "Bill & Melinda Gates Foundation",
+    "description": "Scholarship for outstanding minority students with financial need.",
+    "amount": 50000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.thegatesscholarship.org",
+    "requirements": [
+      {
+        "code": "minority",
+        "label": "Minority Status",
+        "description": "Applicant must belong to an eligible minority group"
+      }
+    ]
+  },
+  {
+    "title": "Fulbright Foreign Student Program",
+    "provider": "U.S. Department of State",
+    "description": "Program enabling graduate students to study in the United States.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Non-US Citizen",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://foreign.fulbrightonline.org",
+    "requirements": [
+      {
+        "code": "degree",
+        "label": "Bachelor's Degree",
+        "description": "Must have completed an undergraduate degree"
+      }
+    ]
+  },
+  {
+    "title": "Rhodes Scholarship",
+    "provider": "Rhodes Trust",
+    "description": "Prestigious scholarship for study at the University of Oxford.",
+    "amount": 70000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": 24,
+    "citizenship": "Eligible Countries",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.rhodeshouse.ox.ac.uk",
+    "requirements": [
+      {
+        "code": "leadership",
+        "label": "Leadership",
+        "description": "Demonstrated leadership and academic excellence"
+      }
+    ]
+  },
+  {
+    "title": "Chevening Scholarship",
+    "provider": "UK Government",
+    "description": "Scholarship for international students to study in the UK.",
+    "amount": 25000,
+    "currency": "GBP",
+    "deadline": "November",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Non-UK Citizen",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.chevening.org",
+    "requirements": [
+      {
+        "code": "experience",
+        "label": "Work Experience",
+        "description": "Minimum two years of work experience required"
+      }
+    ]
+  },
+  {
+    "title": "Commonwealth Scholarship",
+    "provider": "Commonwealth Scholarship Commission",
+    "description": "Scholarship for students from Commonwealth countries.",
+    "amount": 30000,
+    "currency": "GBP",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Commonwealth Citizen",
+    "regions": ["Commonwealth Countries"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://cscuk.fcdo.gov.uk",
+    "requirements": [
+      {
+        "code": "citizenship",
+        "label": "Commonwealth Citizenship",
+        "description": "Must be a citizen of a Commonwealth country"
+      }
+    ]
+  },
+
+  {
+    "title": "AAUW International Fellowship",
+    "provider": "American Association of University Women",
+    "description": "Supports women pursuing full-time graduate study in the U.S.",
+    "amount": 18000,
+    "currency": "USD",
+    "deadline": "November",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Non-US Citizen",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.aauw.org",
+    "requirements": [
+      {
+        "code": "gender",
+        "label": "Women Applicants",
+        "description": "Applicants must identify as women"
+      }
+    ]
+  },
+
+  {
+    "title": "Google Generation Scholarship",
+    "provider": "Google",
+    "description": "Scholarship for students pursuing degrees in computer science and related fields.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://buildyourfuture.withgoogle.com/scholarships",
+    "requirements": [
+      {
+        "code": "field",
+        "label": "STEM Major",
+        "description": "Must be enrolled in a computer science-related program"
+      }
+    ]
+  },
+
+  {
+    "title": "Microsoft Scholarship",
+    "provider": "Microsoft",
+    "description": "Scholarship supporting students in STEM disciplines.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.microsoft.com/en-us/diversity/programs",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Enrollment",
+        "description": "Must be pursuing a STEM-related degree"
+      }
+    ]
+  },
+
+  {
+    "title": "Dell Scholars Program",
+    "provider": "Michael & Susan Dell Foundation",
+    "description": "Provides financial assistance and support services to students.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.dellscholars.org",
+    "requirements": [
+      {
+        "code": "need",
+        "label": "Financial Need",
+        "description": "Demonstrated financial need required"
+      }
+    ]
+  },
+
+  {
+    "title": "Jack Kent Cooke Foundation Scholarship",
+    "provider": "Jack Kent Cooke Foundation",
+    "description": "Highly competitive scholarship for high-achieving students with financial need.",
+    "amount": 40000,
+    "currency": "USD",
+    "deadline": "November",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.jkcf.org",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "High Academic Achievement",
+        "description": "Strong academic record required"
+      }
+    ]
+  },
+  {
+    "title": "National Merit Scholarship",
+    "provider": "National Merit Scholarship Corporation",
+    "description": "Merit-based scholarship awarded to top PSAT/NMSQT performers.",
+    "amount": 2500,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 16,
+    "maxAge": 19,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.nationalmerit.org",
+    "requirements": [
+      {
+        "code": "exam",
+        "label": "PSAT Qualification",
+        "description": "Must qualify via PSAT/NMSQT scores"
+      }
+    ]
+  },
+  {
+    "title": "Horatio Alger Scholarship",
+    "provider": "Horatio Alger Association",
+    "description": "Scholarship for students who have overcome adversity and demonstrate perseverance.",
+    "amount": 25000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://scholars.horatioalger.org",
+    "requirements": [
+      {
+        "code": "adversity",
+        "label": "Adversity",
+        "description": "Must demonstrate financial need and personal adversity"
+      }
+    ]
+  },
+  {
+    "title": "Elks National Foundation Most Valuable Student Scholarship",
+    "provider": "Elks National Foundation",
+    "description": "Merit-based scholarship for high school seniors.",
+    "amount": 50000,
+    "currency": "USD",
+    "deadline": "November",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": 20,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.elks.org/scholars",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Merit",
+        "description": "Academic achievement and leadership required"
+      }
+    ]
+  },
+  {
+    "title": "QuestBridge National College Match",
+    "provider": "QuestBridge",
+    "description": "Connects high-achieving, low-income students with top colleges.",
+    "amount": 80000,
+    "currency": "USD",
+    "deadline": "September",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.questbridge.org",
+    "requirements": [
+      {
+        "code": "income",
+        "label": "Low Income",
+        "description": "Household income typically under national median"
+      }
+    ]
+  },
+  {
+    "title": "Burger King Scholars Program",
+    "provider": "Burger King Foundation",
+    "description": "Scholarship for employees and dependents pursuing higher education.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US or Canada",
+    "regions": ["United States", "Canada"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://burgerking.scholarsapply.org",
+    "requirements": [
+      {
+        "code": "employment",
+        "label": "Employment Connection",
+        "description": "Applicant or parent must be associated with Burger King"
+      }
+    ]
+  },
+  {
+    "title": "Ron Brown Scholar Program",
+    "provider": "Ron Brown Scholar Fund",
+    "description": "Scholarship for academically talented African American students.",
+    "amount": 40000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.ronbrown.org",
+    "requirements": [
+      {
+        "code": "heritage",
+        "label": "African American",
+        "description": "Applicant must identify as African American"
+      }
+    ]
+  },
+  {
+    "title": "Davidson Fellows Scholarship",
+    "provider": "Davidson Institute",
+    "description": "Scholarship for students with extraordinary accomplishments.",
+    "amount": 50000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 12,
+    "maxAge": 18,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.davidsongifted.org",
+    "requirements": [
+      {
+        "code": "achievement",
+        "label": "Exceptional Achievement",
+        "description": "Must demonstrate a significant project or accomplishment"
+      }
+    ]
+  },
+  {
+    "title": "Posse Foundation Scholarship",
+    "provider": "The Posse Foundation",
+    "description": "Leadership-based scholarship providing full tuition.",
+    "amount": 100000,
+    "currency": "USD",
+    "deadline": "September",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["Selected Cities"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.possefoundation.org",
+    "requirements": [
+      {
+        "code": "nomination",
+        "label": "Nomination",
+        "description": "Must be nominated by a Posse partner organization"
+      }
+    ]
+  },
+  {
+    "title": "Rotary Global Grant Scholarship",
+    "provider": "Rotary Foundation",
+    "description": "Funds graduate-level coursework or research abroad.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Peace", "Health", "Education", "Economic Development"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.rotary.org",
+    "requirements": [
+      {
+        "code": "field",
+        "label": "Rotary Focus Area",
+        "description": "Study must align with Rotary focus areas"
+      }
+    ]
+  },
+  {
+    "title": "UNESCO Fellowships Programme",
+    "provider": "UNESCO",
+    "description": "Supports international research and advanced training.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 22,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["International"],
+    "majors": ["Science", "Education", "Culture"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.unesco.org",
+    "requirements": [
+      {
+        "code": "research",
+        "label": "Research Proposal",
+        "description": "Must submit an approved research or study proposal"
+      }
+    ]
+  },
+  {
+    "title": "Asian Development Bank–Japan Scholarship",
+    "provider": "Asian Development Bank",
+    "description": "Scholarship for students from ADB member countries.",
+    "amount": 35000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "ADB Member Countries",
+    "regions": ["Asia-Pacific"],
+    "majors": ["Economics", "Management", "Science"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.adb.org",
+    "requirements": [
+      {
+        "code": "citizenship",
+        "label": "ADB Member Country",
+        "description": "Must be a citizen of an ADB member country"
+      }
+    ]
+  },
+  {
+    "title": "Swedish Institute Scholarships",
+    "provider": "Swedish Institute",
+    "description": "Scholarships for international students to study in Sweden.",
+    "amount": 12000,
+    "currency": "EUR",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Eligible Countries",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://si.se",
+    "requirements": [
+      {
+        "code": "leadership",
+        "label": "Leadership Experience",
+        "description": "Must demonstrate leadership and work experience"
+      }
+    ]
+  },
+  {
+    "title": "Australia Awards Scholarship",
+    "provider": "Australian Government",
+    "description": "Scholarship for students from developing countries to study in Australia.",
+    "amount": 40000,
+    "currency": "AUD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Eligible Countries",
+    "regions": ["Asia", "Africa", "Pacific"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.dfat.gov.au",
+    "requirements": [
+      {
+        "code": "development",
+        "label": "Development Impact",
+        "description": "Must contribute to home country development"
+      }
+    ]
+  },
+  {
+    "title": "Amazon Future Engineer Scholarship",
+    "provider": "Amazon",
+    "description": "Scholarship for students from underserved communities pursuing computer science.",
+    "amount": 40000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Computer Science", "Engineering"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.amazonfutureengineer.com",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Major",
+        "description": "Must plan to pursue computer science or engineering"
+      }
+    ]
+  },
+  {
+    "title": "Generation Google Scholarship (APAC)",
+    "provider": "Google",
+    "description": "Supports students in Asia-Pacific pursuing technology degrees.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "APAC Countries",
+    "regions": ["Asia-Pacific"],
+    "majors": ["Computer Science", "IT"],
+    "incomeBand": "any",
+    "applicationUrl": "https://buildyourfuture.withgoogle.com",
+    "requirements": [
+      {
+        "code": "region",
+        "label": "Regional Eligibility",
+        "description": "Must reside in an APAC country"
+      }
+    ]
+  },
+  {
+    "title": "Intel Scholarship Program",
+    "provider": "Intel Corporation",
+    "description": "Scholarship for students pursuing degrees in technology and engineering.",
+    "amount": 7000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Engineering", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.intel.com",
+    "requirements": [
+      {
+        "code": "enrollment",
+        "label": "Degree Enrollment",
+        "description": "Must be enrolled in an engineering or CS program"
+      }
+    ]
+  },
+  {
+    "title": "Women Techmakers Scholarship",
+    "provider": "Google",
+    "description": "Encourages women to pursue careers in technology.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Technology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.womentechmakers.com",
+    "requirements": [
+      {
+        "code": "gender",
+        "label": "Women Applicants",
+        "description": "Applicant must identify as a woman"
+      }
+    ]
+  },
+  {
+    "title": "Adobe Creativity Scholarship",
+    "provider": "Adobe",
+    "description": "Scholarship for students excelling in creative fields.",
+    "amount": 25000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Design", "Media", "Arts"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.adobe.com",
+    "requirements": [
+      {
+        "code": "portfolio",
+        "label": "Creative Portfolio",
+        "description": "Must submit a creative portfolio"
+      }
+    ]
+  },
+
+  {
+    "title": "Nike Community Impact Scholarship",
+    "provider": "Nike, Inc.",
+    "description": "Scholarship for students demonstrating leadership and community service.",
+    "amount": 8000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://purpose.nike.com",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "Community Service",
+        "description": "Demonstrated community involvement required"
+      }
+    ]
+  },
+
+  {
+    "title": "UNICEF Innovation Fellowship",
+    "provider": "UNICEF",
+    "description": "Supports innovators addressing global challenges.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Technology", "Social Sciences"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.unicef.org",
+    "requirements": [
+      {
+        "code": "innovation",
+        "label": "Innovation Proposal",
+        "description": "Must submit a solution addressing a global problem"
+      }
+    ]
+  },
+
+  {
+    "title": "World Bank Graduate Scholarship Program",
+    "provider": "World Bank",
+    "description": "Scholarship for students from developing countries pursuing graduate studies.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Developing Countries",
+    "regions": ["Africa", "Asia", "Latin America"],
+    "majors": ["Economics", "Development Studies"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.worldbank.org",
+    "requirements": [
+      {
+        "code": "development",
+        "label": "Development Focus",
+        "description": "Must intend to contribute to development efforts"
+      }
+    ]
+  },
+
+  {
+    "title": "HSBC International Scholarship",
+    "provider": "HSBC",
+    "description": "Scholarship supporting international students in finance-related fields.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Finance", "Business"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.hsbc.com",
+    "requirements": [
+      {
+        "code": "field",
+        "label": "Business or Finance",
+        "description": "Must be enrolled in business or finance"
+      }
+    ]
+  },
+
+  {
+    "title": "McDonald's HACER National Scholarship",
+    "provider": "McDonald's Corporation",
+    "description": "Scholarship for Hispanic high school seniors.",
+    "amount": 100000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": 21,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.mcdonalds.com",
+    "requirements": [
+      {
+        "code": "heritage",
+        "label": "Hispanic Heritage",
+        "description": "At least one parent of Hispanic heritage"
+      }
+    ]
+  },
+
+  {
+    "title": "Prudential Spirit of Community Scholarship",
+    "provider": "Prudential Financial",
+    "description": "Recognizes youth volunteers for community service.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "November",
+    "year": 2026,
+    "active": true,
+    "minAge": 14,
+    "maxAge": 18,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://spirit.prudential.com",
+    "requirements": [
+      {
+        "code": "volunteer",
+        "label": "Volunteer Work",
+        "description": "Must demonstrate significant volunteer service"
+      }
+    ]
+  },
+
+  {
+    "title": "L'Oréal-UNESCO For Women in Science",
+    "provider": "L'Oréal Foundation",
+    "description": "Supports women pursuing scientific research.",
+    "amount": 40000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Science", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.forwomeninscience.com",
+    "requirements": [
+      {
+        "code": "gender",
+        "label": "Women Scientists",
+        "description": "Applicant must identify as a woman"
+      }
+    ]
+  },
+
+  {
+    "title": "Toyota Driving Possibilities Scholarship",
+    "provider": "Toyota USA Foundation",
+    "description": "Scholarship for students with disabilities.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 16,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.toyota.com",
+    "requirements": [
+      {
+        "code": "disability",
+        "label": "Disability Status",
+        "description": "Must have a documented disability"
+      }
+    ]
+  },
+
+  {
+    "title": "Shell International Scholarship",
+    "provider": "Shell",
+    "description": "Scholarship for students pursuing energy-related studies.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Energy", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.shell.com",
+    "requirements": [
+      {
+        "code": "field",
+        "label": "Energy Studies",
+        "description": "Must be enrolled in an energy-related discipline"
+      }
+    ]
+  },
+
+  {
+    "title": "Ford Opportunity Scholarship",
+    "provider": "Ford Foundation",
+    "description": "Supports students from underrepresented backgrounds.",
+    "amount": 25000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.fordfoundation.org",
+    "requirements": [
+      {
+        "code": "equity",
+        "label": "Underrepresented Background",
+        "description": "Must demonstrate background underrepresentation"
+      }
+    ]
+  },
+
+  {
+    "title": "SAP Diversity Scholarship",
+    "provider": "SAP",
+    "description": "Scholarship promoting diversity in technology and business.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["IT", "Business"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.sap.com",
+    "requirements": [
+      {
+        "code": "diversity",
+        "label": "Diversity Focus",
+        "description": "Must support diversity and inclusion initiatives"
+      }
+    ]
+  },
+  {
+    "title": "NSF Graduate Research Fellowship Program",
+    "provider": "National Science Foundation",
+    "description": "Supports outstanding graduate students in STEM disciplines.",
+    "amount": 37000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.nsfgrfp.org",
+    "requirements": [
+      {
+        "code": "graduate",
+        "label": "Graduate Enrollment",
+        "description": "Must be pursuing a research-based graduate degree"
+      }
+    ]
+  },
+  {
+    "title": "SMART Scholarship for Service Program",
+    "provider": "U.S. Department of Defense",
+    "description": "Scholarship for STEM students in exchange for government service.",
+    "amount": 46000,
+    "currency": "USD",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.smartscholarship.org",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "Service Commitment",
+        "description": "Post-graduation service required"
+      }
+    ]
+  },
+  {
+    "title": "Boren Scholarship",
+    "provider": "National Security Education Program",
+    "description": "Funds study of languages critical to U.S. national security.",
+    "amount": 25000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.borenawards.org",
+    "requirements": [
+      {
+        "code": "language",
+        "label": "Critical Language Study",
+        "description": "Must study an approved critical language"
+      }
+    ]
+  },
+  {
+    "title": "Truman Scholarship",
+    "provider": "Harry S. Truman Scholarship Foundation",
+    "description": "Supports students pursuing careers in public service.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 20,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Public Policy", "Political Science", "Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.truman.gov",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "Public Service Commitment",
+        "description": "Must demonstrate commitment to public service"
+      }
+    ]
+  },
+  {
+    "title": "Udall Scholarship",
+    "provider": "Udall Foundation",
+    "description": "Scholarship for students committed to environmental or Native American public service.",
+    "amount": 7000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Environmental Studies", "Public Policy"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.udall.gov",
+    "requirements": [
+      {
+        "code": "commitment",
+        "label": "Service Focus",
+        "description": "Must demonstrate environmental or tribal service goals"
+      }
+    ]
+  },
+  {
+    "title": "Paul & Daisy Soros Fellowship for New Americans",
+    "provider": "Soros Foundation",
+    "description": "Supports immigrants and children of immigrants pursuing graduate education.",
+    "amount": 90000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 20,
+    "maxAge": 30,
+    "citizenship": "New American",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.pdsoros.org",
+    "requirements": [
+      {
+        "code": "immigrant",
+        "label": "Immigrant Background",
+        "description": "Must be an immigrant or child of immigrants"
+      }
+    ]
+  },
+  {
+    "title": "Schwarzman Scholars",
+    "provider": "Schwarzman Foundation",
+    "description": "Graduate scholarship for study at Tsinghua University in China.",
+    "amount": 60000,
+    "currency": "USD",
+    "deadline": "September",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": 28,
+    "citizenship": "Any",
+    "regions": ["International"],
+    "majors": ["Public Policy", "Business", "International Studies"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.schwarzmanscholars.org",
+    "requirements": [
+      {
+        "code": "leadership",
+        "label": "Leadership Potential",
+        "description": "Must demonstrate leadership and academic excellence"
+      }
+    ]
+  },
+  {
+    "title": "Knight-Hennessy Scholars",
+    "provider": "Stanford University",
+    "description": "Fully funded graduate scholarship at Stanford University.",
+    "amount": 75000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://knight-hennessy.stanford.edu",
+    "requirements": [
+      {
+        "code": "graduate",
+        "label": "Graduate Admission",
+        "description": "Must apply to a Stanford graduate program"
+      }
+    ]
+  },
+  {
+    "title": "Erasmus Mundus Joint Masters Scholarship",
+    "provider": "European Union",
+    "description": "Scholarship for international students pursuing joint master’s degrees in Europe.",
+    "amount": 30000,
+    "currency": "EUR",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Europe", "International"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://erasmus-plus.ec.europa.eu",
+    "requirements": [
+      {
+        "code": "degree",
+        "label": "Bachelor’s Degree",
+        "description": "Must hold a recognized bachelor’s degree"
+      }
+    ]
+  },
+  {
+    "title": "AAUW Career Development Grant",
+    "provider": "American Association of University Women",
+    "description": "Supports women advancing careers or changing fields.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 23,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.aauw.org",
+    "requirements": [
+      {
+        "code": "gender",
+        "label": "Women Applicants",
+        "description": "Applicants must identify as women"
+      }
+    ]
+  },
+  {
+    "title": "Goldman Sachs MBA Fellowship",
+    "provider": "Goldman Sachs",
+    "description": "Scholarship for diverse students pursuing an MBA.",
+    "amount": 35000,
+    "currency": "USD",
+    "deadline": "June",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Business", "MBA"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.goldmansachs.com",
+    "requirements": [
+      {
+        "code": "mba",
+        "label": "MBA Enrollment",
+        "description": "Must be admitted to an MBA program"
+      }
+    ]
+  },
+  {
+    "title": "AICPA Minority Accounting Scholarship",
+    "provider": "American Institute of CPAs",
+    "description": "Scholarship for minority students pursuing accounting degrees.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["All States"],
+    "majors": ["Accounting"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.aicpa.org",
+    "requirements": [
+      {
+        "code": "major",
+        "label": "Accounting Major",
+        "description": "Must be enrolled in an accounting program"
+      }
+    ]
+  },
+  {
+    "title": "Lockheed Martin STEM Scholarship",
+    "provider": "Lockheed Martin",
+    "description": "Scholarship for students pursuing STEM degrees.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.lockheedmartin.com",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Enrollment",
+        "description": "Must be enrolled in a STEM discipline"
+      }
+    ]
+  },
+  {
+    "title": "Visa Black Scholars Program",
+    "provider": "Visa Inc.",
+    "description": "Scholarship for Black and African American students in business and tech.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Business", "Technology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://usa.visa.com",
+    "requirements": [
+      {
+        "code": "heritage",
+        "label": "Black/African American",
+        "description": "Applicant must identify as Black or African American"
+      }
+    ]
+  },
+  {
+    "title": "TIAA First-Generation Scholarship",
+    "provider": "TIAA",
+    "description": "Supports first-generation college students.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.tiaa.org",
+    "requirements": [
+      {
+        "code": "firstgen",
+        "label": "First-Generation Student",
+        "description": "Must be a first-generation college student"
+      }
+    ]
+  },
+  {
+    "title": "JP Morgan Launching Leaders Scholarship",
+    "provider": "JP Morgan Chase",
+    "description": "Scholarship for students pursuing careers in finance.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Finance", "Economics"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.jpmorganchase.com",
+    "requirements": [
+      {
+        "code": "career",
+        "label": "Finance Career Interest",
+        "description": "Must demonstrate interest in finance"
+      }
+    ]
+  },
+  {
+    "title": "Siemens Competition Scholarship",
+    "provider": "Siemens Foundation",
+    "description": "Scholarship for students excelling in science research.",
+    "amount": 100000,
+    "currency": "USD",
+    "deadline": "September",
+    "year": 2026,
+    "active": true,
+    "minAge": 16,
+    "maxAge": 19,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.siemens-foundation.org",
+    "requirements": [
+      {
+        "code": "research",
+        "label": "Research Project",
+        "description": "Must submit an original research project"
+      }
+    ]
+  },
+  {
+    "title": "Wells Fargo STEM Scholarship",
+    "provider": "Wells Fargo",
+    "description": "Supports students pursuing STEM degrees.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wellsfargo.com",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Major",
+        "description": "Must be enrolled in a STEM program"
+      }
+    ]
+  },
+  {
+    "title": "Red Cross Leaders Save Lives Scholarship",
+    "provider": "American Red Cross",
+    "description": "Scholarship for students promoting blood donation.",
+    "amount": 2500,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 16,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["United States"],
+    "majors": ["Any"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.redcross.org",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "Blood Drive Leadership",
+        "description": "Must organize blood donation drives"
+      }
+    ]
+  },
+  {
+    "title": "UN Women Global Leadership Scholarship",
+    "provider": "UN Women",
+    "description": "Supports women leaders pursuing higher education.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Social Sciences", "Public Policy"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.unwomen.org",
+    "requirements": [
+      {
+        "code": "leadership",
+        "label": "Leadership Experience",
+        "description": "Must demonstrate leadership impact"
+      }
+    ]
+  },
+  {
+    "title": "Meta Elevate Scholarship",
+    "provider": "Meta",
+    "description": "Scholarship supporting underrepresented students in technology.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "IT"],
+    "incomeBand": "any",
+    "applicationUrl": "https://about.meta.com",
+    "requirements": [
+      {
+        "code": "diversity",
+        "label": "Underrepresented Background",
+        "description": "Must belong to an underrepresented group in tech"
+      }
+    ]
+  },
+  {
+    "title": "IBM SkillsBuild Scholarship",
+    "provider": "IBM",
+    "description": "Supports students developing skills in technology and digital careers.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "IT", "Data Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.ibm.com/skillsbuild",
+    "requirements": [
+      {
+        "code": "skills",
+        "label": "Digital Skills",
+        "description": "Must be pursuing technology-related skills or education"
+      }
+    ]
+  },
+  {
+    "title": "Salesforce Futureforce Scholarship",
+    "provider": "Salesforce",
+    "description": "Scholarship for students pursuing careers in cloud computing and CRM.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Information Systems", "Business", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.salesforce.com/company/careers/futureforce",
+    "requirements": [
+      {
+        "code": "career",
+        "label": "Tech Career Interest",
+        "description": "Must demonstrate interest in cloud or enterprise technology"
+      }
+    ]
+  },
+  {
+    "title": "Twitter (X) Diversity in Tech Scholarship",
+    "provider": "X Corp",
+    "description": "Supports underrepresented students pursuing technology careers.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://careers.x.com",
+    "requirements": [
+      {
+        "code": "diversity",
+        "label": "Underrepresented Group",
+        "description": "Applicant must belong to an underrepresented group in tech"
+      }
+    ]
+  },
+  {
+    "title": "Snapchat Scholars Program",
+    "provider": "Snap Inc.",
+    "description": "Scholarship for students pursuing careers in media and technology.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Media", "Computer Science", "Design"],
+    "incomeBand": "any",
+    "applicationUrl": "https://careers.snap.com",
+    "requirements": [
+      {
+        "code": "portfolio",
+        "label": "Creative or Technical Portfolio",
+        "description": "Must demonstrate skills relevant to Snap’s platforms"
+      }
+    ]
+  },
+  {
+    "title": "TikTok Scholars Program",
+    "provider": "TikTok",
+    "description": "Supports students interested in digital media, policy, and technology.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Media Studies", "Technology", "Public Policy"],
+    "incomeBand": "any",
+    "applicationUrl": "https://careers.tiktok.com",
+    "requirements": [
+      {
+        "code": "interest",
+        "label": "Digital Media Interest",
+        "description": "Must demonstrate interest in digital platforms or policy"
+      }
+    ]
+  },
+  {
+    "title": "Intel AI Scholarship",
+    "provider": "Intel Corporation",
+    "description": "Scholarship for students focusing on artificial intelligence and machine learning.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Artificial Intelligence", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.intel.com",
+    "requirements": [
+      {
+        "code": "ai",
+        "label": "AI Focus",
+        "description": "Must be studying AI or machine learning"
+      }
+    ]
+  },
+  {
+    "title": "Cisco Global Impact Scholarship",
+    "provider": "Cisco Systems",
+    "description": "Scholarship for students working on global connectivity and networking.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Networking", "IT", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.cisco.com",
+    "requirements": [
+      {
+        "code": "networking",
+        "label": "Networking Studies",
+        "description": "Must be enrolled in networking or IT programs"
+      }
+    ]
+  },
+  {
+    "title": "Oracle Women in Technology Scholarship",
+    "provider": "Oracle",
+    "description": "Encourages women to pursue careers in technology.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Information Systems"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.oracle.com",
+    "requirements": [
+      {
+        "code": "gender",
+        "label": "Women Applicants",
+        "description": "Applicant must identify as a woman"
+      }
+    ]
+  },
+  {
+    "title": "Qualcomm Innovation Fellowship",
+    "provider": "Qualcomm",
+    "description": "Supports research-driven students in wireless and mobile technologies.",
+    "amount": 50000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Engineering", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.qualcomm.com",
+    "requirements": [
+      {
+        "code": "research",
+        "label": "Research Proposal",
+        "description": "Must submit a research proposal in wireless technology"
+      }
+    ]
+  },
+  {
+    "title": "Dell Technologies Scholars Program",
+    "provider": "Dell Technologies",
+    "description": "Supports students from underserved backgrounds pursuing higher education.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["Any"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.delltechnologies.com",
+    "requirements": [
+      {
+        "code": "need",
+        "label": "Financial Need",
+        "description": "Must demonstrate financial need"
+      }
+    ]
+  },
+  {
+    "title": "Capital One STEM Scholars",
+    "provider": "Capital One",
+    "description": "Scholarship for students pursuing STEM fields.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["All States"],
+    "majors": ["STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.capitalone.com",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Enrollment",
+        "description": "Must be enrolled in a STEM program"
+      }
+    ]
+  },
+  {
+    "title": "Netflix Creative Equity Scholarship",
+    "provider": "Netflix",
+    "description": "Supports underrepresented creatives in film and media.",
+    "amount": 25000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Film", "Media", "Arts"],
+    "incomeBand": "any",
+    "applicationUrl": "https://jobs.netflix.com",
+    "requirements": [
+      {
+        "code": "creative",
+        "label": "Creative Background",
+        "description": "Must demonstrate creative work in film or media"
+      }
+    ]
+  },
+  {
+    "title": "Spotify Sound Futures Scholarship",
+    "provider": "Spotify",
+    "description": "Scholarship for students pursuing music, audio, or technology careers.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Music", "Audio Engineering", "Technology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.spotify.com",
+    "requirements": [
+      {
+        "code": "music",
+        "label": "Music or Audio Focus",
+        "description": "Must demonstrate interest in music or audio technology"
+      }
+    ]
+  },
+  {
+    "title": "Airbnb Community Impact Scholarship",
+    "provider": "Airbnb",
+    "description": "Supports students working on community-based initiatives.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Social Sciences", "Urban Studies"],
+    "incomeBand": "any",
+    "applicationUrl": "https://careers.airbnb.com",
+    "requirements": [
+      {
+        "code": "community",
+        "label": "Community Impact",
+        "description": "Must demonstrate community-focused work"
+      }
+    ]
+  },
+  {
+    "title": "Zoom Cares Scholarship",
+    "provider": "Zoom Video Communications",
+    "description": "Scholarship supporting students using technology for social good.",
+    "amount": 8000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Technology", "Education"],
+    "incomeBand": "any",
+    "applicationUrl": "https://explore.zoom.us",
+    "requirements": [
+      {
+        "code": "social",
+        "label": "Social Impact",
+        "description": "Must demonstrate use of technology for social good"
+      }
+    ]
+  },
+  {
+    "title": "Red Hat Open Source Scholarship",
+    "provider": "Red Hat",
+    "description": "Supports students contributing to open-source software.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Software Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.redhat.com",
+    "requirements": [
+      {
+        "code": "opensource",
+        "label": "Open Source Contribution",
+        "description": "Must demonstrate open-source contributions"
+      }
+    ]
+  },
+  {
+    "title": "HP Digital Equity Scholarship",
+    "provider": "HP Inc.",
+    "description": "Supports students improving digital access and equity.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Technology", "Education"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.hp.com",
+    "requirements": [
+      {
+        "code": "equity",
+        "label": "Digital Equity Focus",
+        "description": "Must demonstrate work toward digital inclusion"
+      }
+    ]
+  },
+  {
+    "title": "VMware Academic Innovation Scholarship",
+    "provider": "VMware",
+    "description": "Scholarship for students innovating in cloud and virtualization.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Cloud Computing"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.vmware.com",
+    "requirements": [
+      {
+        "code": "cloud",
+        "label": "Cloud Innovation",
+        "description": "Must demonstrate cloud or virtualization innovation"
+      }
+    ]
+  },
+  {
+    "title": "Stripe Climate Scholarship",
+    "provider": "Stripe",
+    "description": "Supports students working on climate and sustainability solutions.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Environmental Science", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://stripe.com",
+    "requirements": [
+      {
+        "code": "climate",
+        "label": "Climate Focus",
+        "description": "Must demonstrate work on climate solutions"
+      }
+    ]
+  },
+  {
+    "title": "Palantir Future Scholars Program",
+    "provider": "Palantir Technologies",
+    "description": "Scholarship for students interested in data analytics and policy.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Data Science", "Public Policy"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.palantir.com",
+    "requirements": [
+      {
+        "code": "data",
+        "label": "Data Analysis Interest",
+        "description": "Must demonstrate interest in data-driven decision making"
+      }
+    ]
+  },
+  {
+    "title": "Unity Game Development Scholarship",
+    "provider": "Unity Technologies",
+    "description": "Supports students pursuing careers in game development.",
+    "amount": 10000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Game Development", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://unity.com",
+    "requirements": [
+      {
+        "code": "game",
+        "label": "Game Development",
+        "description": "Must demonstrate game development skills"
+      }
+    ]
+  },
+  {
+    "title": "Epic Games Creator Scholarship",
+    "provider": "Epic Games",
+    "description": "Scholarship for students building games and immersive experiences.",
+    "amount": 15000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Game Design", "Computer Graphics"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.epicgames.com",
+    "requirements": [
+      {
+        "code": "portfolio",
+        "label": "Creative Portfolio",
+        "description": "Must submit a portfolio of game or XR projects"
+      }
+    ]
+  },
+  {
+    "title": "NVIDIA GPU Computing Scholarship",
+    "provider": "NVIDIA",
+    "description": "Supports students specializing in GPU computing and AI.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "AI", "Engineering"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.nvidia.com",
+    "requirements": [
+      {
+        "code": "gpu",
+        "label": "GPU Computing",
+        "description": "Must focus on GPU or accelerated computing"
+      }
+    ]
+  },
+  {
+    "title": "Atlassian Future Leaders Scholarship",
+    "provider": "Atlassian",
+    "description": "Scholarship for future leaders in technology and product development.",
+    "amount": 12000,
+    "currency": "USD",
+    "deadline": "April",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Computer Science", "Product Management"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.atlassian.com",
+    "requirements": [
+      {
+        "code": "leadership",
+        "label": "Leadership Potential",
+        "description": "Must demonstrate leadership in tech projects"
+      }
+    ]
+  },
+  {
+    "title": "OpenAI Future Innovators Scholarship",
+    "provider": "OpenAI",
+    "description": "Supports students exploring AI for societal benefit.",
+    "amount": 30000,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Artificial Intelligence", "Computer Science"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.openai.com",
+    "requirements": [
+      {
+        "code": "ai",
+        "label": "AI for Good",
+        "description": "Must demonstrate interest in ethical or beneficial AI"
+      }
+    ]
+  },
+  {
+    "title": "American Society for Microbiology (ASM) Undergraduate Research Fellowship",
+    "provider": "American Society for Microbiology",
+    "description": "Supports undergraduate students pursuing research in microbiology.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Microbiology", "Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://asm.org/Undergraduate-Research-Fellowship",
+    "requirements": [
+      {
+        "code": "research",
+        "label": "Research Experience",
+        "description": "Must be enrolled in undergraduate microbiology research"
+      }
+    ]
+  },
+  {
+    "title": "Barry Goldwater Scholarship",
+    "provider": "Goldwater Foundation",
+    "description": "Merit-based scholarship for STEM students, including biology majors.",
+    "amount": 7500,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": 24,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Biochemistry", "Molecular Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://goldwater.scholarsapply.org",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Academic Merit",
+        "description": "Strong academic record in STEM fields"
+      }
+    ]
+  },
+  {
+    "title": "Society for Developmental Biology (SDB) Undergraduate Travel Award",
+    "provider": "Society for Developmental Biology",
+    "description": "Supports travel costs for undergraduate biology students presenting research.",
+    "amount": 1000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Biology", "Developmental Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.sdbonline.org",
+    "requirements": [
+      {
+        "code": "presentation",
+        "label": "Research Presentation",
+        "description": "Must present research at SDB conference"
+      }
+    ]
+  },
+  {
+    "title": "AAAS Mass Media Science & Engineering Fellows Program",
+    "provider": "American Association for the Advancement of Science",
+    "description": "Supports science students, including biology majors, in journalism internships.",
+    "amount": 6000,
+    "currency": "USD",
+    "deadline": "January",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Science Communication"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.aaas.org/programs/mass-media-fellowship",
+    "requirements": [
+      {
+        "code": "communication",
+        "label": "Science Communication",
+        "description": "Interest in science journalism and communication"
+      }
+    ]
+  },
+  {
+    "title": "American Physiological Society (APS) Undergraduate Summer Research Fellowship",
+    "provider": "American Physiological Society",
+    "description": "Supports undergraduates conducting physiology research during the summer.",
+    "amount": 4500,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Physiology", "Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.physiology.org/education/undergraduate-programs",
+    "requirements": [
+      {
+        "code": "summer",
+        "label": "Summer Research",
+        "description": "Must be enrolled in undergraduate research during summer"
+      }
+    ]
+  },
+  {
+    "title": "Sigma Xi Grants-in-Aid of Research",
+    "provider": "Sigma Xi",
+    "description": "Supports student research in biological sciences and related fields.",
+    "amount": 1000,
+    "currency": "USD",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Biology", "Biochemistry", "Ecology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.sigmaxi.org/programs/grants-in-aid-of-research",
+    "requirements": [
+      {
+        "code": "researchproposal",
+        "label": "Research Proposal",
+        "description": "Must submit a research proposal and faculty endorsement"
+      }
+    ]
+  },
+  {
+    "title": "American Society of Plant Biologists (ASPB) Undergraduate Research Award",
+    "provider": "ASPB",
+    "description": "Supports undergraduate research in plant biology and botany.",
+    "amount": 1500,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Botany", "Plant Biology", "Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://aspb.org/education/undergraduate-research-awards",
+    "requirements": [
+      {
+        "code": "plant",
+        "label": "Plant Biology Focus",
+        "description": "Must conduct research in plant biology"
+      }
+    ]
+  },
+  {
+    "title": "National Institutes of Health (NIH) Undergraduate Scholarship Program",
+    "provider": "NIH",
+    "description": "Scholarship for students committed to biomedical research careers.",
+    "amount": 20000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Biomedical Sciences"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.training.nih.gov/programs/ugsp",
+    "requirements": [
+      {
+        "code": "service",
+        "label": "NIH Service Commitment",
+        "description": "Must commit to NIH research service after graduation"
+      }
+    ]
+  },
+  {
+    "title": "American Society of Human Genetics (ASHG) Genetics Education Fund Scholarship",
+    "provider": "ASHG",
+    "description": "Supports students pursuing genetics and genomics research.",
+    "amount": 2500,
+    "currency": "USD",
+    "deadline": "May",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Genetics", "Biology", "Genomics"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.ashg.org",
+    "requirements": [
+      {
+        "code": "genetics",
+        "label": "Genetics Research",
+        "description": "Must be involved in genetics/genomics research"
+      }
+    ]
+  },
+  {
+    "title": "Society for Conservation Biology (SCB) Student Research Grant",
+    "provider": "Society for Conservation Biology",
+    "description": "Supports conservation biology student research projects.",
+    "amount": 3000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["Global"],
+    "majors": ["Conservation Biology", "Ecology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://conbio.org",
+    "requirements": [
+      {
+        "code": "conservation",
+        "label": "Conservation Research",
+        "description": "Must be enrolled in conservation biology research"
+      }
+    ]
+  },
+  {
+    "title": "American Association of University Women (AAUW) Selected Professions Fellowship",
+    "provider": "AAUW",
+    "description": "Supports women pursuing STEM graduate degrees, including biology.",
+    "amount": 18000,
+    "currency": "USD",
+    "deadline": "December",
+    "year": 2026,
+    "active": true,
+    "minAge": 21,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Biochemistry", "Molecular Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.aauw.org/resources/programs/fellowships-grants",
+    "requirements": [
+      {
+        "code": "women",
+        "label": "Women Applicants",
+        "description": "Open to women pursuing graduate STEM degrees"
+      }
+    ]
+  },
+  {
+    "title": "National Science Foundation (NSF) Graduate Research Fellowship",
+    "provider": "NSF",
+    "description": "Supports graduate students in STEM, including biology-related research.",
+    "amount": 38000,
+    "currency": "USD",
+    "deadline": "October",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Biochemistry", "Ecology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.nsfgrfp.org",
+    "requirements": [
+      {
+        "code": "graduate",
+        "label": "Graduate Research",
+        "description": "Must be enrolled in a graduate STEM program"
+      }
+    ]
+  },
+  {
+    "title": "Hispanic Scholarship Fund (HSF) STEM Scholarship",
+    "provider": "Hispanic Scholarship Fund",
+    "description": "Supports Hispanic students pursuing STEM majors, including biology.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "February",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.hsf.net",
+    "requirements": [
+      {
+        "code": "hispanic",
+        "label": "Hispanic Heritage",
+        "description": "Must identify as Hispanic/Latino"
+      }
+    ]
+  },
+  {
+    "title": "UNCF STEM Scholars Program",
+    "provider": "United Negro College Fund",
+    "description": "Supports African American students pursuing STEM degrees, including biology.",
+    "amount": 6000,
+    "currency": "USD",
+    "deadline": "March",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "STEM"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.uncf.org",
+    "requirements": [
+      {
+        "code": "stem",
+        "label": "STEM Major",
+        "description": "Must be pursuing a STEM degree"
+      }
+    ]
+  },
+  {
+    "title": "John Reed Memorial Scholarship",
+    "provider": "CSU Bakersfield Biology Department",
+    "description": "Merit scholarship for sophomores or juniors majoring in environmental, conservation, or wildlife biology.",
+    "amount": 800,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Environmental Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.csub.edu/biology/department/scholarships.shtml",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Merit",
+        "description": "Requires strong academic standing"
+      }
+    ]
+  },
+  {
+    "title": "Friends of Biology Scholarship",
+    "provider": "CSU Bakersfield Biology Department",
+    "description": "Need-based scholarship open to biology majors.",
+    "amount": 700,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "low",
+    "applicationUrl": "https://www.csub.edu/biology/department/scholarships.shtml",
+    "requirements": [
+      {
+        "code": "need",
+        "label": "Financial Need",
+        "description": "Must demonstrate financial need"
+      }
+    ]
+  },
+  {
+    "title": "Frederick Munz Biology Scholarship",
+    "provider": "University of Oregon",
+    "description": "Scholarship for biology majors demonstrating academic merit and financial need.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March 2",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://naturalsciences.uoregon.edu/biology/undergraduate-programs/scholarships",
+    "requirements": [
+      {
+        "code": "fafsa",
+        "label": "FAFSA",
+        "description": "FAFSA required to determine need"
+      }
+    ]
+  },
+  {
+    "title": "William Sistrom Biology Scholarship",
+    "provider": "University of Oregon",
+    "description": "Award for biology majors with strong academic achievement.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March 2",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://naturalsciences.uoregon.edu/biology/undergraduate-programs/scholarships",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Merit",
+        "description": "Academic excellence in biology"
+      }
+    ]
+  },
+  {
+    "title": "George Streisinger Biology Scholarship",
+    "provider": "University of Oregon",
+    "description": "Scholarship for biology majors with strong academic and research potential.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March 2",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://naturalsciences.uoregon.edu/biology/undergraduate-programs/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "Rod Capaldi Biology Scholarship",
+    "provider": "University of Oregon",
+    "description": "Award for biology majors showing academic promise.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March 2",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://naturalsciences.uoregon.edu/biology/undergraduate-programs/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "John Postlethwait Biology Scholarship",
+    "provider": "University of Oregon",
+    "description": "Scholarship supporting biology majors with merit and need.",
+    "amount": 5000,
+    "currency": "USD",
+    "deadline": "March 2",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen or Permanent Resident",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://naturalsciences.uoregon.edu/biology/undergraduate-programs/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "Biology Alumni Scholarship",
+    "provider": "Towson University",
+    "description": "Award for junior or senior biology majors with high academic achievement.",
+    "amount": 3550,
+    "currency": "USD",
+    "deadline": "February 14",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://towson.academicworks.com/applications",
+    "requirements": [
+      {
+        "code": "merit",
+        "label": "Merit",
+        "description": "GPA and involvement in research or volunteer service"
+      }
+    ]
+  },
+  {
+    "title": "Dr. Donald M. Ramsey Family Scholarship",
+    "provider": "Western Carolina University Biology Department",
+    "description": "Scholarship for pre-health biology majors with strong academic and civic contributions.",
+    "amount": 2000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Pre-Health Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "Anastasia ‘Stacy’ O’Connell Research Scholarship",
+    "provider": "Western Carolina University Biology Department",
+    "description": "Supports biology majors pursuing research, particularly in cancer and molecular genetics.",
+    "amount": 1700,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology", "Cancer Research"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "Biology Department Scholarship (WCU)",
+    "provider": "Western Carolina University Biology Department",
+    "description": "General award for continuing biology majors.",
+    "amount": 1000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "Rice Family Scholarship",
+    "provider": "Western Carolina University Biology Department",
+    "description": "Scholarship for biology majors showing academic promise.",
+    "amount": 1000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "J. Gerald Eller Scholarship",
+    "provider": "Western Carolina University Biology Department",
+    "description": "Award for biology majors with promise of a successful biology career.",
+    "amount": 500,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "Mountain Counties of North Carolina Biology Scholarship",
+    "provider": "Western Carolina University Biology Department",
+    "description": "Award for biology majors from mountain counties of North Carolina.",
+    "amount": 500,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 17,
+    "maxAge": null,
+    "citizenship": "US Citizen",
+    "regions": ["North Carolina, USA"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.wcu.edu/learn/departments-schools-colleges/cas/science-and-math/biology/biology-scholarships.aspx",
+    "requirements": []
+  },
+  {
+    "title": "Aquatic Biology Annual Scholarship",
+    "provider": "Bemidji State University",
+    "description": "Scholarship for juniors or seniors majoring in aquatic biology.",
+    "amount": 3000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["United States"],
+    "majors": ["Aquatic Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.bemidjistate.edu/academics/biology/student-resources/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "Harold Borchers Scholarship",
+    "provider": "Bemidji State University Biology Department",
+    "description": "Scholarship for biology majors based on interest and commitment to scientific excellence.",
+    "amount": 2000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.bemidjistate.edu/academics/biology/student-resources/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "Gurnee Bridgeman Biology Scholarship",
+    "provider": "Bemidji State University Biology Department",
+    "description": "Scholarship with preference for research or capstone experience in biology.",
+    "amount": 2000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.bemidjistate.edu/academics/biology/student-resources/scholarships",
+    "requirements": []
+  },
+  {
+    "title": "Caroline M. Czarnecki Biology Scholarship",
+    "provider": "Bemidji State University Biology Department",
+    "description": "Scholarship for junior or senior biology majors with strong GPA.",
+    "amount": 2000,
+    "currency": "USD",
+    "deadline": "varies",
+    "year": 2026,
+    "active": true,
+    "minAge": 18,
+    "maxAge": null,
+    "citizenship": "Any",
+    "regions": ["United States"],
+    "majors": ["Biology"],
+    "incomeBand": "any",
+    "applicationUrl": "https://www.bemidjistate.edu/academics/biology/student-resources/scholarships",
+    "requirements": []
+  }
+]
